@@ -1,0 +1,6 @@
+{
+  "name": "Job Portal",
+  "description": "A comprehensive Job Portal platform with job search, applications, candidate management, employer company profiles, and admin moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
